@@ -7,6 +7,8 @@ description: Make a mobile game understandable and fair before making it pretty 
 
 Strict order: **logic, then sizes, then physics, then juice, then art.** While level 1 is not interesting, do not polish visuals. A beautiful level nobody understands is a failed level.
 
+**Studio rules.** Also follow section "Game logic first" of [`studio-rules.md`](references/studio-rules.md): corrections from shipping real games, with how often each came up.
+
 ## 1. Logic: five answers before code
 
 Write one sentence for each in `docs/LOGIC.md`. No answer means no mechanic.

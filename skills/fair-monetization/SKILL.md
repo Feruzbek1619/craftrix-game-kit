@@ -7,6 +7,8 @@ description: Ads and in-app purchases for mobile games that earn without getting
 
 Choose the most profitable option **inside the rules**: store policies, privacy law, no fake traffic. A ban costs more than any revenue. Do not promise revenue until it is measured.
 
+**Studio rules.** Also follow section "Monetization" of [`studio-rules.md`](../game-logic-first/references/studio-rules.md): corrections from shipping real games, with how often each came up.
+
 ## 1. The red line
 
 - **Never tap your own ads.** Not once, not "to test". Ad networks ban accounts for invalid clicks, and a repeat ban is usually permanent. Do not create a second ad account to get around a ban.

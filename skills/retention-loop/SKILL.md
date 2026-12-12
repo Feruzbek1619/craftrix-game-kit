@@ -7,6 +7,8 @@ description: Design why players come back to a mobile game or casual app - four 
 
 Build the first day together with the answer to "why tomorrow?". A game that is fun once and has no reason to return is not finished.
 
+**Studio rules.** Also follow section "Retention" of [`studio-rules.md`](../game-logic-first/references/studio-rules.md): corrections from shipping real games, with how often each came up.
+
 ## 1. Four return reasons, as a table in the design doc
 
 | When | Reason to open the game | Example |

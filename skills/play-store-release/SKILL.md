@@ -5,6 +5,8 @@ description: Ship a mobile game to Google Play without rejections - current plat
 
 # Google Play release
 
+**Studio rules.** Also follow section "Store release" of [`studio-rules.md`](../game-logic-first/references/studio-rules.md): corrections from shipping real games, with how often each came up.
+
 ## 1. What an agent may do, and where it stops
 
 An agent may build, test, prepare graphics and texts, and fill drafts. **Stop and hand over to the human for:**

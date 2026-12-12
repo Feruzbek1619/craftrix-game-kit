@@ -50,6 +50,8 @@ AI agents write game code fast. They also ship games nobody understands, screens
 | [`play-store-release`](skills/play-store-release/SKILL.md) | The game is finished. Requirements, 11-step release order, graphics sizes, listing checker. |
 | [`mobile-game-engineering`](skills/mobile-game-engineering/SKILL.md) | Writing gameplay or UI code. 5 ms logic budget, lifecycle, crash-proof saves, QA matrix. |
 
+Every skill also links its section of [`studio-rules.md`](skills/game-logic-first/references/studio-rules.md): 45 corrections a studio owner had to repeat while shipping real games (references first, content volume, sound, ads on approval day, store filing), each with how often it came up.
+
 ## Scripts
 
 Python 3.11+, standard library only.

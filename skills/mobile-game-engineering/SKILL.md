@@ -7,6 +7,8 @@ description: Engineering rules for mobile games and apps on any stack (Unity, Fl
 
 Ask before writing any gameplay or UI code: "will this hold 60 fps on a three-year-old mid-range Android?" If unclear, say so before generating, not after. A feature that runs at 40 fps is a bug.
 
+**Studio rules.** Also follow section "Engineering" of [`studio-rules.md`](../game-logic-first/references/studio-rules.md): corrections from shipping real games, with how often each came up.
+
 ## 1. Frame budget
 
 | Target | Frame | Game logic + input + UI state on the main or game thread |

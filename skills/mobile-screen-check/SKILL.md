@@ -7,6 +7,8 @@ description: Check and fix the screens of a mobile game - spacing, type sizes, e
 
 Ready-made buttons, panels and dialogs stay as they are. You fix the **layout**: where things stand and how far apart. Numbers are in dp at a 390 dp wide screen; in a 3D framework keep the same fractions of the screen.
 
+**Studio rules.** Also follow section "Screens" of [`studio-rules.md`](../game-logic-first/references/studio-rules.md): corrections from shipping real games, with how often each came up.
+
 ## 1. Spacing
 
 | Where | dp |
