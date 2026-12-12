@@ -1,10 +1,12 @@
 import importlib.util
 import pathlib
+import sys
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("ad", ROOT / "skills/fair-monetization/scripts/ad_policy_check.py")
 ad = importlib.util.module_from_spec(spec)
+sys.modules[spec.name] = ad
 spec.loader.exec_module(ad)
 
 

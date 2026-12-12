@@ -1,12 +1,14 @@
 import importlib.util
 import json
 import pathlib
+import sys
 import tempfile
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("lst", ROOT / "skills/play-store-release/scripts/check_listing.py")
 lst = importlib.util.module_from_spec(spec)
+sys.modules[spec.name] = lst
 spec.loader.exec_module(lst)
 
 GOOD_FULL = ("Clear the board one arrow at a time. Every chapter adds a new rule.\n"
