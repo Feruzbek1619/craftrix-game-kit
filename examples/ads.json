@@ -1,0 +1,6 @@
+{
+  "profile": "levels",
+  "interstitial": {"start_level": 5, "every_n_wins": 2, "min_interval_s": 90, "grace_minutes": 10},
+  "rewarded": {"daily_cap": 15},
+  "app_open": {"start_level": 3, "min_interval_s": 240}
+}

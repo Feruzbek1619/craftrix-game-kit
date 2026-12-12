@@ -1,0 +1,8 @@
+{"t": 0, "type": "launch"}
+{"t": 620, "type": "level_win", "level": 5}
+{"t": 680, "type": "level_win", "level": 6}
+{"t": 700, "type": "interstitial"}
+{"t": 760, "type": "level_win", "level": 7}
+{"t": 775, "type": "level_win", "level": 8}
+{"t": 785, "type": "level_loss", "level": 9}
+{"t": 790, "type": "interstitial"}

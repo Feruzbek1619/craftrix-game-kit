@@ -1,0 +1,20 @@
+{
+  "name": "craftrix-game-kit",
+  "description": "Marketplace for Craftrix Game Kit - skills for shipping mobile games with AI agents",
+  "owner": {
+    "name": "Feruzbek Otaqulov (Dasta Creative)",
+    "url": "https://github.com/Feruzbek1619"
+  },
+  "plugins": [
+    {
+      "name": "craftrix-game-kit",
+      "description": "Game logic before code, screen checks, fair ads and purchases, retention loops, Google Play release, mobile engineering rules.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Feruzbek Otaqulov (Dasta Creative)",
+        "url": "https://github.com/Feruzbek1619"
+      }
+    }
+  ]
+}

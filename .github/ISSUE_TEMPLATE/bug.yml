@@ -1,0 +1,21 @@
+name: Bug in a script or skill
+description: A script reports something wrong, or a skill gives advice that broke your game or your store review
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Skill or script
+      placeholder: "fair-monetization / ad_policy_check.py"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source (policy page, store rejection text, profiler capture)

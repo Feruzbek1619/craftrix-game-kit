@@ -1,0 +1,13 @@
+{
+  "name": "craftrix-game-kit",
+  "version": "0.1.0",
+  "description": "How a small studio ships mobile games with AI agents: game logic before code, screen checks, fair ads and purchases, retention, Google Play release and mobile engineering rules.",
+  "author": {
+    "name": "Feruzbek Otaqulov (Dasta Creative)",
+    "url": "https://github.com/Feruzbek1619"
+  },
+  "homepage": "https://github.com/Feruzbek1619/craftrix-game-kit",
+  "repository": "https://github.com/Feruzbek1619/craftrix-game-kit",
+  "license": "MIT",
+  "keywords": ["mobile-games", "game-design", "unity", "flutter", "admob", "google-play", "monetization", "retention", "agent-skills"]
+}

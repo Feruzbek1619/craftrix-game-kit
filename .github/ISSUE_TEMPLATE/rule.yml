@@ -1,0 +1,24 @@
+name: New rule or number
+description: Propose a rule, threshold or checklist item that you have verified in a shipped game
+labels: ["rule"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: "mobile-screen-check"
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: The rule, in one or two sentences
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A shipped game, a store rejection, an official policy link, or before and after numbers. Rules without evidence are not merged.
+    validations:
+      required: true
