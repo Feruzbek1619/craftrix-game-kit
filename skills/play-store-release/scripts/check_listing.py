@@ -32,6 +32,10 @@ PROMO_WORDS = {
     "en": ["best", "top", "#1", "no. 1", "number one", "free", "sale", "discount", "cheap", "hot", "new"],
     "ru": ["лучший", "лучшая", "лучшее", "топ", "№1", "бесплатно", "бесплатная", "бесплатный", "скидка", "распродажа"],
     "uz": ["eng yaxshi", "bepul", "chegirma", "top"],
+    # Use explicit rankings: "топ" alone can mean a group in Kazakh or a ball in Kyrgyz.
+    "kk": ["ең үздік", "ең жақсы", "тегін", "топ-10", "топ 10", "жеңілдік", "жаппай сатылым"],
+    "ky": ["эң мыкты", "акысыз", "бекер", "топ-10", "топ 10", "арзандатуу", "акция"],
+    "tg": ["беҳтарин", "ройгон", "топ-10", "топ 10", "тахфиф", "аксия"],
 }
 EMOJI = re.compile("[%s-%s%s-%s%s-%s%s]" % tuple(chr(c) for c in (0x1F300, 0x1FAFF, 0x2600, 0x27BF, 0x2B00, 0x2BFF, 0xFE0F)))
 REPEATED_SPECIAL = re.compile(r"([!?*.$#~])\1{1,}")

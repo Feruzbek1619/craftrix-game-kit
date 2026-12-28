@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `check_listing.py`: flag ranking and promo words in Kazakh, Kyrgyz and Tajik titles and short descriptions.
+
 ## 0.1.0 - 2026-12-12
 
 - Skills: `game-logic-first`, `mobile-screen-check`, `fair-monetization`, `retention-loop`, `play-store-release`, `mobile-game-engineering`.

@@ -42,6 +42,20 @@ class ListingTest(unittest.TestCase):
         self.assertIn("promo", codes(lst.check_locale("ru-RU", dict(GOOD, title="Лучший пазл - Стрелки"))))
         self.assertIn("promo", codes(lst.check_locale("uz-UZ", dict(GOOD, title="Bepul oʻyin - Strelkalar"))))
 
+    def test_promo_words_kazakh(self):
+        for title in ("Ең үздік ойын", "Тегін ойын", "Топ 10", "50% жеңілдік", "Жаппай сатылым"):
+            self.assertIn("promo", codes(lst.check_locale("kk-KZ", dict(GOOD, title=title))), title)
+        self.assertNotIn("promo", codes(lst.check_locale("kk-KZ", dict(GOOD, title="Топ құру"))))
+
+    def test_promo_words_kyrgyz(self):
+        for title in ("Эң мыкты оюн", "Акысыз оюн", "Бекер оюн", "Топ-10", "Арзандатуу", "Акция"):
+            self.assertIn("promo", codes(lst.check_locale("ky-KG", dict(GOOD, title=title))), title)
+        self.assertNotIn("promo", codes(lst.check_locale("ky-KG", dict(GOOD, title="Топ ойноо"))))
+
+    def test_promo_words_tajik(self):
+        for title in ("Беҳтарин бозӣ", "Бозии ройгон", "Топ-10", "Тахфиф", "Аксия"):
+            self.assertIn("promo", codes(lst.check_locale("tg-TJ", dict(GOOD, title=title))), title)
+
     def test_promo_word_inside_another_word_is_fine(self):
         self.assertNotIn("promo", codes(lst.check_locale("en-US", dict(GOOD, title="Stopwatch Freedom - Run"))))
 
